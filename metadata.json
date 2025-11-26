@@ -1,0 +1,5 @@
+{
+  "name": "StoryBoard AI & Sora Flow",
+  "description": "A professional tool to convert novel text into structured storyboards, image prompts, and Sora 2.0 video prompts using Gemini 2.5.",
+  "requestFramePermissions": []
+}
